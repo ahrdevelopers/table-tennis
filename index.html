@@ -1,0 +1,122 @@
+<!-- 1762169227352 -->
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="./patch/_cloner-v3-30.js"></script>
+<script src="./patch/_cloner-monitor-v1-1.js?/gamemonetize=ubg911/table-tennis/"></script>
+<script src="./patch/gamemonetize/_cloner.js"></script>
+
+	<title>Table Tennis Ultra Mega Tournament</title>
+	<meta charset="utf-8">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="viewport" content="initial-scale=1.0,maximum-scale=1.01, minimal-ui" />
+	<style>
+		body {
+			margin: 0px;
+			padding: 0px;
+			width: 100%;
+			overflow:hidden
+		}	
+
+		canvas {	
+			-ms-touch-action: none;
+			image-rendering: -o-crisp-edges;           
+			image-rendering: optimize-contrast;        
+			-ms-interpolation-mode: nearest-neighbor;  
+			-webkit-tap-highlight-color: rgba(0,0,0,0);
+			-moz-tap-highlight-color: rgba(0,0,0,0);
+			tap-highlight-color: rgba(0,0,0,0);
+			user-select: none;
+			-webkit-touch-callout: none;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			-ms-user-select: none;
+		} 
+	</style>
+		<style type="text/css">
+		
+		@font-face{
+		font-family:"BenchNine";
+		src:url("Fonts/BenchNine-Regular.ttf") format("truetype");
+		}
+		
+		@font-face{
+		font-family:"Assistant";
+		src:url("Fonts/Assistant-SemiBold.ttf") format("truetype");
+		}
+		
+		@font-face{
+		font-family:"Allan";
+		src:url("Fonts/Allan-Bold.ttf") format("truetype");
+		}
+		
+		@font-face{
+		font-family:"Mouse Memoirs";
+		src:url("Fonts/MouseMemoirs-Regular.ttf") format("truetype");
+		}
+						
+		@font-face{
+		font-family:"PT Sans Narrow";
+		src:url("Fonts/PTSansNarrow-Regular.ttf") format("truetype");
+		}
+				
+		@font-face{
+		font-family:"Russo One";
+		src:url("Fonts/RussoOne-Regular.ttf") format("truetype");
+		}
+		
+		@font-face{
+		font-family:"Mada";
+		src:url("Fonts/Mada-Regular.ttf") format("truetype");
+		}
+
+	</style>
+</head>
+	
+	<body style= "margin: 0px; padding: 0px; overflow: hidden;"> 
+		<div id="canvas-wrapper" style="overflow:visible; width:100%; height:100%; margin:0; padding:0; position:absolute;">
+		   <canvas id="canvas" moz-opaque></canvas>
+		</div>
+	<script>
+(function (a, b, c) {
+   var d = a.getElementsByTagName(b)[0];
+   a.getElementById(c) || (a = a.createElement(b), a.id = c, a.src = "./patch/gamemonetize/sdk_preload.js?https://api.gamemonetize.com/sdk_preload.js?v=" + Date.now(), d.parentNode.insertBefore(a, d))
+})(document, "script", "gamemonetize-mobile-api"); 
+</script>
+</body>
+   	<script src="seedRandom.js"></script>
+	<script src="TweenMax.min.js"></script>
+	<script src="Howler.min.js"></script>
+	<script src="VisibilityManager.js"></script>
+	<script src="app.js"></script>
+	<script type="text/javascript">
+		hasEndGameLink = false;
+	    loadLang("en");
+		window.SDK_OPTIONS = {
+		  gameId: "k1kros6teajw6xfhdqfh7cwez89ujns6",
+		  onEvent: function (a) {
+			 switch (a.name) {
+				case "SDK_GAME_PAUSE":
+				   // pause game logic / mute audio
+				   break;
+				case "SDK_GAME_START":
+				   // advertisement done, resume game logic and unmute audio
+				   break;
+				case "SDK_READY":
+				   sdk.showBanner();
+				   break;
+			 }
+		  }
+	   };
+	(function (a, b, c) {
+	   var d = a.getElementsByTagName(b)[0];
+	   a.getElementById(c) || (a = a.createElement(b), a.id = c, a.src = "https://api.gamemonetize.com/sdk.js", d.parentNode.insertBefore(a, d))
+	})(document, "script", "gamemonetize-sdk"); 
+	
+	setInterval(function () {
+		if (typeof sdk !== 'undefined' && sdk.showBanner !== 'undefined') {
+		sdk.showBanner();
+	}
+	}, 90000);
+	</script>
+</html>
